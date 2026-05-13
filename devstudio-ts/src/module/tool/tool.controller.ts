@@ -1,4 +1,5 @@
-import { Controller, Get, Logger } from '@nestjs/common'
+import { Controller, Get } from '@nestjs/common'
+import { Logger } from 'nestjs-pino'
 
 @Controller()
 export class ToolController {

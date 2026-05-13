@@ -24,11 +24,12 @@
         "@nestjs/config": "^4.0.4",
         "@nestjs/core": "^11.0.1",
         "@nestjs/platform-express": "^11.0.1",
-        "nest-winston": "^1.10.2",
+        "nestjs-pino": "^4.6.1",
+        "pino-roll": "^4.0.0",
         "reflect-metadata": "^0.2.2",
         "rxjs": "^7.8.1",
         "source-map-support": "^0.5.21",
-        "winston": "^3.19.0",
+        "uuid": "^14.0.0",
         "winston-daily-rotate-file": "^5.0.0"
     },
     "devDependencies": {
@@ -42,6 +43,7 @@
         "@types/node": "^24.0.0",
         "@types/source-map-support": "^0.5.10",
         "@types/supertest": "^7.0.0",
+        "@types/uuid": "^11.0.0",
         "eslint": "^9.18.0",
         "eslint-config-prettier": "^10.0.1",
         "eslint-plugin-prettier": "^5.2.2",
