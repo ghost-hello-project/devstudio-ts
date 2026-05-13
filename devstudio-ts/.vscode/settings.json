@@ -1,0 +1,118 @@
+{
+    // 隐藏某些文件
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/CVS": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/node_modules": true
+    },
+    // 路径别名
+    // 核心：强制优先使用路径别名
+    "typescript.preferences.importModuleSpecifier": "non-relative",
+    "javascript.preferences.importModuleSpecifier": "non-relative",
+    // 确保启用路径建议（你之前设置为了 false，请改为 true 或删除）
+    "typescript.suggest.paths": true,
+    "javascript.suggest.paths": true,
+    // 自动导入时的首选项
+    "typescript.preferences.importModuleSpecifierEnding": "minimal",
+    // 保存时自动格式化
+    "editor.formatOnSave": true,
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "prettier.configPath": ".prettierrc",
+    // 修改了注释的颜色
+    "editor.tokenColorCustomizations": {
+        "comments": {
+            "foreground": "#4a524e",
+            "fontStyle": ""
+        }
+    },
+    // 右侧标尺
+    "editor.rulers": [140],
+    // 关闭形参显示
+    "editor.inlayHints.enabled": "off",
+    // vscode使用的ts的sdk路径是我们依赖中的ts，不是vscode内置的ts版本
+    "typescript.tsdk": "./node_modules/typescript/lib",
+    // todo 配置
+    // "todo-tree.filtering.excludeGlobs": [
+    //     "**/third/**"
+    // ],
+    "todo-tree.filtering.includeGlobs": ["**/include/**", "**/src/**"],
+    "todo-tree.filtering.ignoreGitSubmodules": true,
+    "todohighlight.keywords": [],
+    "todo-tree.tree.showCountsInTree": true,
+    "todohighlight.keywordsPattern": "TODO:|FIXME:|NOTE:|\\(([^)]+)\\)",
+    "todohighlight.defaultStyle": {},
+    "todohighlight.isEnable": false,
+    "todo-tree.highlights.customHighlight": {
+        "BUG": {
+            "icon": "bug",
+            "foreground": "#F56C6C",
+            "type": "line"
+        },
+        "FIXME": {
+            "icon": "flame",
+            "foreground": "#FF9800",
+            "type": "line"
+        },
+        "TODO": {
+            "foreground": "#409EFF",
+            "type": "line"
+        },
+        "NOTE": {
+            "icon": "note",
+            "foreground": "#67C23A",
+            "type": "line"
+        },
+        "INFO": {
+            "icon": "info",
+            "foreground": "#909399",
+            "type": "line"
+        },
+        "TAG": {
+            "icon": "tag",
+            "foreground": "#409EFF",
+            "type": "line"
+        },
+        "HACK": {
+            "icon": "versions",
+            "foreground": "#E040FB",
+            "type": "line"
+        },
+        "XXX": {
+            "icon": "unverified",
+            "foreground": "#E91E63",
+            "type": "line"
+        }
+    },
+    "todo-tree.general.tags": ["BUG", "HACK", "FIXME", "TODO", "INFO", "NOTE", "TAG", "XXX"],
+    "todo-tree.general.statusBar": "total",
+    // 任务栏 task 快捷按钮
+    "VsCodeTaskButtons.showCounter": true,
+    "VsCodeTaskButtons.tasks": [
+        {
+            "label": "format",
+            "task": "format"
+        },
+        {
+            "label": "doc",
+            "task": "doc"
+        },
+        {
+            "label": "$(debug-configure) build",
+            "task": "build"
+        },
+        {
+            "label": "$(notebook-execute) dev",
+            "task": "dev"
+        },
+        {
+            "label": "test",
+            "task": "test"
+        }
+    ]
+}

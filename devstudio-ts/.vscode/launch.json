@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug MCL (tsx)",
+            "type": "node",
+            "request": "launch",
+            // 指定使用项目本地的 tsx
+            "runtimeExecutable": "${workspaceRoot}/node_modules/.bin/tsx",
+            "args": ["${workspaceRoot}/src/index.ts"],
+            "cwd": "${workspaceRoot}",
+            "internalConsoleOptions": "openOnSessionStart",
+            "skipFiles": ["<node_internals>/**"],
+            "env": {
+                "NODE_ENV": "development"
+            }
+        }
+    ]
+}

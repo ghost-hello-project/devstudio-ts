@@ -1,15 +1,17 @@
-import { Module } from '@nestjs/common'
-import { AppController } from '@/app.controller'
-import { AppService } from '@/app.service'
+import { ToolModule } from '@/module/tool/tool.module'
+import { Global, Logger, Module } from '@nestjs/common'
 import { ConfigModule } from '@nestjs/config'
 
+@Global()
 @Module({
     imports: [
+        ToolModule,
         ConfigModule.forRoot({
             isGlobal: true,
         }),
     ],
-    controllers: [AppController],
-    providers: [AppService],
+    controllers: [],
+    providers: [Logger],
+    exports: [Logger],
 })
 export class AppModule {}
